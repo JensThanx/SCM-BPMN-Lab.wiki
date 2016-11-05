@@ -2,4 +2,4 @@
 
 [Redmine/CandyCane](http://nekobukuro.net/cc/candycane/projects/bpm-lab)
 
-[Eclipse-Setup]
+[[Eclipse-Setup]]
